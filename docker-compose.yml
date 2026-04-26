@@ -1,0 +1,7 @@
+services:
+  cleaning-rotation-reminder:
+    build: .
+    container_name: cleaning-rotation-reminder
+    restart: unless-stopped
+    env_file:
+      - ./deploy/cleaning-rotation-reminder.env

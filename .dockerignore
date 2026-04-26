@@ -1,0 +1,11 @@
+bin/
+obj/
+publish/
+
+.git/
+.env
+deploy/cleaning-rotation-reminder.env
+*.user
+*.suo
+
+.DS_Store

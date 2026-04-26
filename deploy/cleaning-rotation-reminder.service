@@ -1,0 +1,18 @@
+[Unit]
+Description=Cleaning Rotation Reminder
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/opt/cleaning-rotation-reminder
+ExecStart=/usr/bin/dotnet /opt/cleaning-rotation-reminder/CleaningRotationReminder.dll
+Restart=always
+RestartSec=10
+KillSignal=SIGINT
+SyslogIdentifier=cleaning-rotation-reminder
+User=www-data
+Environment=DOTNET_ENVIRONMENT=Production
+EnvironmentFile=/etc/cleaning-rotation-reminder.env
+
+[Install]
+WantedBy=multi-user.target
