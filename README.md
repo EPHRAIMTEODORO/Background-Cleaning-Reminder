@@ -2,6 +2,16 @@
 
 Backend-only .NET 8 Worker Service that sends one weekly email reminder with the current month's cleaning assignments.
 
+## Next.js Web App
+
+This repository also contains the small Next.js cleaning assignment web app in:
+
+```text
+CleaningAssignmentWebApp/
+```
+
+Use that folder as the Vercel project root if you want to deploy the web app.
+
 ## Configuration
 
 Keep personal data out of `appsettings.json`. The app reads configuration from environment variables, and it also loads a local `.env` file automatically for development.
